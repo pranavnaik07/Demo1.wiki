@@ -1,4 +1,4 @@
-# Heading 1
+![aw](https://github.com/pranavnaik07/Demo1/blob/master/not%20alone.jpg?raw=true)# Heading 1
 
 ## Heading 2
 |Roll no.|Name|Dept|
@@ -17,4 +17,4 @@
 
 [Google](https://www.google.com)
 
-![KATANA](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F32559907210.html&psig=AOvVaw3qqc_OAzFlJNJiHMOiGTAr&ust=1579255129037000&source=images&cd=vfe&ved=2ahUKEwig-Yn57YfnAhX34TgGHUW9DtMQr4kDegUIARCTAg)
+![kat](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRfqgJ4OWaNc7xt9htaznW_2fnoCzXSML1k-20GoeA5YNKlmsIT)
